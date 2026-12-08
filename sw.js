@@ -1,4 +1,4 @@
-const CACHE='rastem-v4.7',AI_CACHE='rastemAI-u2netp-ort1201-v1';
+const CACHE='rastem-v4.8',AI_CACHE='rastemAI-u2netp-ort1201-v1';
 const FILES=['./','./index.html','./app.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./bg-worker.js','./bg-licenses.txt'];
 const runtime='https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.20.1/';
 const assets={
