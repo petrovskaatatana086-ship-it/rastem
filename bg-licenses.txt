@@ -1,0 +1,12 @@
+Растём — optional local background removal
+U²-Net-p: Xuebin Qin et al., Apache License 2.0
+https://github.com/xuebinqin/U-2-Net
+https://github.com/xuebinqin/U-2-Net/blob/master/LICENSE
+ONNX export: rembg (MIT), https://github.com/danielgatis/rembg
+Model mirror: https://huggingface.co/skillsafe-ai/u2netp
+SHA-256: 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8
+ONNX Runtime Web 1.20.1: Microsoft, MIT
+https://github.com/microsoft/onnxruntime/blob/v1.20.1/LICENSE
+https://cdnjs.com/libraries/onnxruntime-web/1.20.1
+Resources are downloaded unmodified on demand, not bundled.
+Only GET requests for static components. Image pixels stay on the device.
