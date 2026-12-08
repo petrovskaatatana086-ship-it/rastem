@@ -33,4 +33,6 @@
 .theme-swatch{width:22px;height:22px;flex-shrink:0;border:1px solid var(--card-border);background:var(--card-end);border-radius:50%}
 .theme-choice[aria-pressed="true"] .theme-swatch::after{content:"✓";display:grid;place-items:center;height:100%;color:#302732}
 @media(min-width:650px){#view[data-catalog-layout="grid"] .result-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.theme-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.tryon{background:#f8e8c9!important;color:#77501a!important}.notice p{margin:6px 0 10px}
 </style></head><body><main><header><div class="brand"><div class="logo">🌱</div><div><h1>Растём</h1><p class="muted">Детский гардероб</p></div></div><button class="secondary" id="topAdd" aria-label="Добавить вещь">＋ Вещь</button></header><div id="alert" class="notice error" hidden></div><div id="childSwitch" hidden></div><div id="view"></div></main><nav class="nav" aria-label="Разделы"><button data-page="home"><b>⌂</b>Главная</button><button data-page="wardrobe"><b>♧</b>Гардероб</button><button data-page="storage"><b>▣</b>Хранение</button><button data-page="archive"><b>▤</b>Архив</button><button data-page="references"><b>▥</b>Справочники</button><button data-page="settings"><b>⚙</b>Настройки</button></nav><div id="toast" role="status" hidden></div><script src="app.js"></script></body></html>
